@@ -1,0 +1,2 @@
+# Installation
+Node.js 20+ : `npm install`, puis définir `OPENAI_API_KEY` dans l'environnement serveur et lancer `npm start`. Ouvrir http://localhost:3000. Le modèle est configurable via OPENAI_VISION_MODEL. Ne jamais publier la clé. Avant déploiement public, ajouter authentification, limitation de débit et politique de confidentialité. Prototype non testé en exécution. Les hypothèses de simulation ne sont pas des benchmarks Meta. Les prévisions de messages et achats sont des scénarios distincts.
